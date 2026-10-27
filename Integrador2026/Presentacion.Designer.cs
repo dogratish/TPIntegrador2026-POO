@@ -98,7 +98,7 @@
             // 
             toolStripMenuItem2.Name = "toolStripMenuItem2";
             toolStripMenuItem2.ShortcutKeys = Keys.Alt | Keys.F4;
-            toolStripMenuItem2.Size = new Size(180, 22);
+            toolStripMenuItem2.Size = new Size(138, 22);
             toolStripMenuItem2.Text = "Salir";
             toolStripMenuItem2.Click += toolStripMenuItem2_Click;
             // 
@@ -489,7 +489,7 @@
             // 
             pbxFotoproducto.BorderStyle = BorderStyle.FixedSingle;
             pbxFotoproducto.Image = (Image)resources.GetObject("pbxFotoproducto.Image");
-            pbxFotoproducto.Location = new Point(700, 25);
+            pbxFotoproducto.Location = new Point(700, 24);
             pbxFotoproducto.Name = "pbxFotoproducto";
             pbxFotoproducto.Size = new Size(190, 260);
             pbxFotoproducto.SizeMode = PictureBoxSizeMode.Zoom;
