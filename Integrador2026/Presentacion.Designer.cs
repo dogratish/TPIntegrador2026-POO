@@ -17,330 +17,534 @@
 
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
-            this.menuStrip1 = new System.Windows.Forms.MenuStrip();
-            this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
-            this.imageList1 = new System.Windows.Forms.ImageList(this.components);
-            this.tbcPrincipal = new System.Windows.Forms.TabControl();
-            this.tcbProducto = new System.Windows.Forms.TabPage();
-            this.tbcVendedor = new System.Windows.Forms.TabPage();
-            this.tbcClienteIndividuo = new System.Windows.Forms.TabPage();
-            this.tbcClienteEmpresa = new System.Windows.Forms.TabPage();
-            this.pbxFotoproducto = new System.Windows.Forms.PictureBox();
-            this.pbxVendedor = new System.Windows.Forms.PictureBox();
-            this.lblProdNombre = new System.Windows.Forms.Label();
-            this.txtProdNombre = new System.Windows.Forms.TextBox();
-            this.lblProdDescripcion = new System.Windows.Forms.Label();
-            this.txtProdDescripcion = new System.Windows.Forms.TextBox();
-            this.lblProdPrecioCosto = new System.Windows.Forms.Label();
-            this.txtProdPrecioCosto = new System.Windows.Forms.TextBox();
-            this.lblProdMargen = new System.Windows.Forms.Label();
-            this.txtProdMargen = new System.Windows.Forms.TextBox();
-            this.lblProdIva = new System.Windows.Forms.Label();
-            this.txtProdIva = new System.Windows.Forms.TextBox();
-            this.lblProdPrecioBruto = new System.Windows.Forms.Label();
-            this.txtProdPrecioBruto = new System.Windows.Forms.TextBox();
-            this.lblProdPrecioVenta = new System.Windows.Forms.Label();
-            this.txtProdPrecioVenta = new System.Windows.Forms.TextBox();
-            this.lblProdProveedor = new System.Windows.Forms.Label();
-            this.txtProdProveedor = new System.Windows.Forms.TextBox();
-            this.lblProdCategoria = new System.Windows.Forms.Label();
-            this.cmbProdCategoria = new System.Windows.Forms.ComboBox();
-            this.lblProdSubcategoria = new System.Windows.Forms.Label();
-            this.cmbProdSubcategoria = new System.Windows.Forms.ComboBox();
-            this.lblVenNombre = new System.Windows.Forms.Label();
-            this.txtVenNombre = new System.Windows.Forms.TextBox();
-            this.lblVenApellido = new System.Windows.Forms.Label();
-            this.txtVenApellido = new System.Windows.Forms.TextBox();
-            this.lblVenDni = new System.Windows.Forms.Label();
-            this.txtVenDni = new System.Windows.Forms.TextBox();
-            this.lblVenCuit = new System.Windows.Forms.Label();
-            this.mtxVenCuit = new System.Windows.Forms.MaskedTextBox();
-            this.menuStrip1.SuspendLayout();
-            this.tbcPrincipal.SuspendLayout();
-            this.tcbProducto.SuspendLayout();
-            this.tbcVendedor.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pbxFotoproducto)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pbxVendedor)).BeginInit();
-            this.SuspendLayout();
+            components = new System.ComponentModel.Container();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Presentacion));
+            menuStrip1 = new MenuStrip();
+            toolStripMenuItem1 = new ToolStripMenuItem();
+            toolStripMenuItem2 = new ToolStripMenuItem();
+            imageList1 = new ImageList(components);
+            tbcClienteEmpresa = new TabPage();
+            lblEmpresasEnDesarrollo = new Label();
+            tbcClienteIndividuo = new TabPage();
+            lblClientesEnDesarrollo = new Label();
+            tbcVendedor = new TabPage();
+            groupBox3 = new GroupBox();
+            lblVenNombre = new Label();
+            txtVenNombre = new TextBox();
+            txtVenApellido = new TextBox();
+            txtVenDni = new TextBox();
+            lblVenApellido = new Label();
+            lblVenDni = new Label();
+            lblVenCuit = new Label();
+            mtxVenCuit = new MaskedTextBox();
+            pbxVendedor = new PictureBox();
+            tcbProducto = new TabPage();
+            groupBox2 = new GroupBox();
+            lblProdPrecioCosto = new Label();
+            txtProdPrecioCosto = new TextBox();
+            txtProdMargen = new TextBox();
+            txtProdIva = new TextBox();
+            txtProdPrecioBruto = new TextBox();
+            txtProdPrecioVenta = new TextBox();
+            lblProdMargen = new Label();
+            lblProdIva = new Label();
+            lblProdPrecioBruto = new Label();
+            lblProdPrecioVenta = new Label();
+            groupBox1 = new GroupBox();
+            lblProdNombre = new Label();
+            txtProdNombre = new TextBox();
+            lblProdDescripcion = new Label();
+            txtProdDescripcion = new TextBox();
+            lblProdProveedor = new Label();
+            txtProdProveedor = new TextBox();
+            lblProdCategoria = new Label();
+            cmbProdCategoria = new ComboBox();
+            lblProdSubcategoria = new Label();
+            cmbProdSubcategoria = new ComboBox();
+            pbxFotoproducto = new PictureBox();
+            tbcPrincipal = new TabControl();
+            menuStrip1.SuspendLayout();
+            tbcClienteEmpresa.SuspendLayout();
+            tbcClienteIndividuo.SuspendLayout();
+            tbcVendedor.SuspendLayout();
+            groupBox3.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pbxVendedor).BeginInit();
+            tcbProducto.SuspendLayout();
+            groupBox2.SuspendLayout();
+            groupBox1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pbxFotoproducto).BeginInit();
+            tbcPrincipal.SuspendLayout();
+            SuspendLayout();
             // 
             // menuStrip1
             // 
-            this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { this.toolStripMenuItem1 });
-            this.menuStrip1.Location = new System.Drawing.Point(0, 0);
-            this.menuStrip1.Name = "menuStrip1";
-            this.menuStrip1.Size = new System.Drawing.Size(800, 24);
-            this.menuStrip1.TabIndex = 0;
+            menuStrip1.BackColor = Color.MidnightBlue;
+            menuStrip1.Items.AddRange(new ToolStripItem[] { toolStripMenuItem1 });
+            menuStrip1.Location = new Point(0, 0);
+            menuStrip1.Name = "menuStrip1";
+            menuStrip1.Size = new Size(960, 24);
+            menuStrip1.TabIndex = 0;
             // 
             // toolStripMenuItem1
             // 
-            this.toolStripMenuItem1.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { this.toolStripMenuItem2 });
-            this.toolStripMenuItem1.Name = "toolStripMenuItem1";
-            this.toolStripMenuItem1.Text = "Archivo";
+            toolStripMenuItem1.BackColor = Color.MidnightBlue;
+            toolStripMenuItem1.DropDownItems.AddRange(new ToolStripItem[] { toolStripMenuItem2 });
+            toolStripMenuItem1.ForeColor = Color.White;
+            toolStripMenuItem1.Name = "toolStripMenuItem1";
+            toolStripMenuItem1.Size = new Size(60, 20);
+            toolStripMenuItem1.Text = "Archivo";
             // 
             // toolStripMenuItem2
             // 
-            this.toolStripMenuItem2.Name = "toolStripMenuItem2";
-            this.toolStripMenuItem2.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Alt | System.Windows.Forms.Keys.F4)));
-            this.toolStripMenuItem2.Text = "Salir";
-            this.toolStripMenuItem2.Click += new System.EventHandler(this.toolStripMenuItem2_Click);
+            toolStripMenuItem2.Name = "toolStripMenuItem2";
+            toolStripMenuItem2.ShortcutKeys = Keys.Alt | Keys.F4;
+            toolStripMenuItem2.Size = new Size(180, 22);
+            toolStripMenuItem2.Text = "Salir";
+            toolStripMenuItem2.Click += toolStripMenuItem2_Click;
             // 
             // imageList1
             // 
-            this.imageList1.ColorDepth = System.Windows.Forms.ColorDepth.Depth32Bit;
-            this.imageList1.ImageSize = new System.Drawing.Size(32, 32);
-            this.imageList1.TransparentColor = System.Drawing.Color.Transparent;
-            // 
-            // tbcPrincipal
-            // 
-            this.tbcPrincipal.Controls.Add(this.tcbProducto);
-            this.tbcPrincipal.Controls.Add(this.tbcVendedor);
-            this.tbcPrincipal.Controls.Add(this.tbcClienteIndividuo);
-            this.tbcPrincipal.Controls.Add(this.tbcClienteEmpresa);
-            this.tbcPrincipal.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tbcPrincipal.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold);
-            this.tbcPrincipal.ImageList = this.imageList1;
-            this.tbcPrincipal.ItemSize = new System.Drawing.Size(140, 38);
-            this.tbcPrincipal.Location = new System.Drawing.Point(0, 24);
-            this.tbcPrincipal.Name = "tbcPrincipal";
-            this.tbcPrincipal.SelectedIndex = 0;
-            this.tbcPrincipal.SizeMode = System.Windows.Forms.TabSizeMode.Fixed;
-            this.tbcPrincipal.TabIndex = 1;
-            // 
-            // tcbProducto
-            // 
-            this.tcbProducto.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.tcbProducto.ImageKey = "Productos";
-            this.tcbProducto.Name = "tcbProducto";
-            this.tcbProducto.Text = "Productos";
-            this.tcbProducto.UseVisualStyleBackColor = true;
-            this.tcbProducto.Controls.Add(this.pbxFotoproducto);
-            // 
-            // tbcVendedor
-            // 
-            this.tbcVendedor.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.tbcVendedor.ImageKey = "Vendedores";
-            this.tbcVendedor.Name = "tbcVendedor";
-            this.tbcVendedor.Text = "Vendedores";
-            this.tbcVendedor.UseVisualStyleBackColor = true;
-            this.tbcVendedor.Controls.Add(this.pbxVendedor);
-            // 
-            // tbcClienteIndividuo
-            // 
-            this.tbcClienteIndividuo.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.tbcClienteIndividuo.ImageKey = "Clientes";
-            this.tbcClienteIndividuo.Name = "tbcClienteIndividuo";
-            this.tbcClienteIndividuo.Text = "Clientes";
-            this.tbcClienteIndividuo.UseVisualStyleBackColor = true;
+            imageList1.ColorDepth = ColorDepth.Depth32Bit;
+            imageList1.ImageSize = new Size(32, 32);
+            imageList1.TransparentColor = Color.Transparent;
             // 
             // tbcClienteEmpresa
             // 
-            this.tbcClienteEmpresa.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.tbcClienteEmpresa.ImageKey = "Empresas";
-            this.tbcClienteEmpresa.Name = "tbcClienteEmpresa";
-            this.tbcClienteEmpresa.Text = "Empresas";
-            this.tbcClienteEmpresa.UseVisualStyleBackColor = true;
+            tbcClienteEmpresa.BackColor = Color.WhiteSmoke;
+            tbcClienteEmpresa.Controls.Add(lblEmpresasEnDesarrollo);
+            tbcClienteEmpresa.Font = new Font("Microsoft Sans Serif", 10F);
+            tbcClienteEmpresa.ImageKey = "Empresas";
+            tbcClienteEmpresa.Location = new Point(4, 42);
+            tbcClienteEmpresa.Name = "tbcClienteEmpresa";
+            tbcClienteEmpresa.Size = new Size(952, 342);
+            tbcClienteEmpresa.TabIndex = 3;
+            tbcClienteEmpresa.Text = "Empresas";
             // 
-            // pbxFotoproducto
+            // lblEmpresasEnDesarrollo
             // 
-            this.pbxFotoproducto.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pbxFotoproducto.Location = new System.Drawing.Point(480, 22);
-            this.pbxFotoproducto.Name = "pbxFotoproducto";
-            this.pbxFotoproducto.Size = new System.Drawing.Size(260, 260);
-            this.pbxFotoproducto.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pbxFotoproducto.TabStop = false;
+            lblEmpresasEnDesarrollo.AutoSize = true;
+            lblEmpresasEnDesarrollo.Font = new Font("Segoe UI", 20F);
+            lblEmpresasEnDesarrollo.ForeColor = Color.Gray;
+            lblEmpresasEnDesarrollo.Location = new Point(309, 153);
+            lblEmpresasEnDesarrollo.Name = "lblEmpresasEnDesarrollo";
+            lblEmpresasEnDesarrollo.Size = new Size(334, 37);
+            lblEmpresasEnDesarrollo.TabIndex = 1;
+            lblEmpresasEnDesarrollo.Text = "SECCIÓN EN DESARROLLO";
+            // 
+            // tbcClienteIndividuo
+            // 
+            tbcClienteIndividuo.BackColor = Color.WhiteSmoke;
+            tbcClienteIndividuo.Controls.Add(lblClientesEnDesarrollo);
+            tbcClienteIndividuo.Font = new Font("Microsoft Sans Serif", 10F);
+            tbcClienteIndividuo.ImageKey = "Clientes";
+            tbcClienteIndividuo.Location = new Point(4, 42);
+            tbcClienteIndividuo.Name = "tbcClienteIndividuo";
+            tbcClienteIndividuo.Size = new Size(952, 342);
+            tbcClienteIndividuo.TabIndex = 2;
+            tbcClienteIndividuo.Text = "Clientes";
+            // 
+            // lblClientesEnDesarrollo
+            // 
+            lblClientesEnDesarrollo.AutoSize = true;
+            lblClientesEnDesarrollo.Font = new Font("Segoe UI", 20F);
+            lblClientesEnDesarrollo.ForeColor = Color.Gray;
+            lblClientesEnDesarrollo.Location = new Point(309, 153);
+            lblClientesEnDesarrollo.Name = "lblClientesEnDesarrollo";
+            lblClientesEnDesarrollo.Size = new Size(334, 37);
+            lblClientesEnDesarrollo.TabIndex = 0;
+            lblClientesEnDesarrollo.Text = "SECCIÓN EN DESARROLLO";
+            lblClientesEnDesarrollo.TextAlign = ContentAlignment.MiddleCenter;
+            lblClientesEnDesarrollo.Click += label1_Click;
+            // 
+            // tbcVendedor
+            // 
+            tbcVendedor.BackColor = Color.WhiteSmoke;
+            tbcVendedor.Controls.Add(groupBox3);
+            tbcVendedor.Controls.Add(pbxVendedor);
+            tbcVendedor.Font = new Font("Microsoft Sans Serif", 10F);
+            tbcVendedor.ImageKey = "Vendedores";
+            tbcVendedor.Location = new Point(4, 42);
+            tbcVendedor.Name = "tbcVendedor";
+            tbcVendedor.Size = new Size(952, 342);
+            tbcVendedor.TabIndex = 1;
+            tbcVendedor.Text = "Vendedores";
+            // 
+            // groupBox3
+            // 
+            groupBox3.Controls.Add(lblVenNombre);
+            groupBox3.Controls.Add(txtVenNombre);
+            groupBox3.Controls.Add(txtVenApellido);
+            groupBox3.Controls.Add(txtVenDni);
+            groupBox3.Controls.Add(lblVenApellido);
+            groupBox3.Controls.Add(lblVenDni);
+            groupBox3.Controls.Add(lblVenCuit);
+            groupBox3.Controls.Add(mtxVenCuit);
+            groupBox3.ForeColor = Color.MidnightBlue;
+            groupBox3.Location = new Point(339, 21);
+            groupBox3.Name = "groupBox3";
+            groupBox3.Size = new Size(532, 255);
+            groupBox3.TabIndex = 9;
+            groupBox3.TabStop = false;
+            groupBox3.Text = "Datos del vendedor";
+            // 
+            // lblVenNombre
+            // 
+            lblVenNombre.AutoSize = true;
+            lblVenNombre.Location = new Point(77, 58);
+            lblVenNombre.Name = "lblVenNombre";
+            lblVenNombre.Size = new Size(62, 17);
+            lblVenNombre.TabIndex = 9;
+            lblVenNombre.Text = "Nombre:";
+            // 
+            // txtVenNombre
+            // 
+            txtVenNombre.Location = new Point(209, 55);
+            txtVenNombre.Name = "txtVenNombre";
+            txtVenNombre.Size = new Size(260, 23);
+            txtVenNombre.TabIndex = 10;
+            // 
+            // txtVenApellido
+            // 
+            txtVenApellido.Location = new Point(209, 100);
+            txtVenApellido.Name = "txtVenApellido";
+            txtVenApellido.Size = new Size(260, 23);
+            txtVenApellido.TabIndex = 12;
+            // 
+            // txtVenDni
+            // 
+            txtVenDni.Location = new Point(209, 146);
+            txtVenDni.Name = "txtVenDni";
+            txtVenDni.Size = new Size(130, 23);
+            txtVenDni.TabIndex = 14;
+            // 
+            // lblVenApellido
+            // 
+            lblVenApellido.AutoSize = true;
+            lblVenApellido.Location = new Point(77, 104);
+            lblVenApellido.Name = "lblVenApellido";
+            lblVenApellido.Size = new Size(62, 17);
+            lblVenApellido.TabIndex = 11;
+            lblVenApellido.Text = "Apellido:";
+            // 
+            // lblVenDni
+            // 
+            lblVenDni.AutoSize = true;
+            lblVenDni.Location = new Point(77, 149);
+            lblVenDni.Name = "lblVenDni";
+            lblVenDni.Size = new Size(35, 17);
+            lblVenDni.TabIndex = 13;
+            lblVenDni.Text = "DNI:";
+            // 
+            // lblVenCuit
+            // 
+            lblVenCuit.AutoSize = true;
+            lblVenCuit.Location = new Point(77, 194);
+            lblVenCuit.Name = "lblVenCuit";
+            lblVenCuit.Size = new Size(43, 17);
+            lblVenCuit.TabIndex = 15;
+            lblVenCuit.Text = "CUIT:";
+            // 
+            // mtxVenCuit
+            // 
+            mtxVenCuit.Location = new Point(209, 191);
+            mtxVenCuit.Mask = "99-99999999-9";
+            mtxVenCuit.Name = "mtxVenCuit";
+            mtxVenCuit.Size = new Size(130, 23);
+            mtxVenCuit.TabIndex = 16;
             // 
             // pbxVendedor
             // 
-            this.pbxVendedor.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pbxVendedor.Location = new System.Drawing.Point(480, 22);
-            this.pbxVendedor.Name = "pbxVendedor";
-            this.pbxVendedor.Size = new System.Drawing.Size(260, 260);
-            this.pbxVendedor.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pbxVendedor.TabStop = false;
-            // lblProdNombre
-            this.lblProdNombre.AutoSize = true;
-            this.lblProdNombre.Location = new System.Drawing.Point(20, 25);
-            this.lblProdNombre.Name = "lblProdNombre";
-            this.lblProdNombre.Text = "Nombre:";
-            // txtProdNombre
-            this.txtProdNombre.Location = new System.Drawing.Point(170, 22);
-            this.txtProdNombre.Name = "txtProdNombre";
-            this.txtProdNombre.Size = new System.Drawing.Size(260, 23);
-            this.tcbProducto.Controls.Add(this.lblProdNombre);
-            this.tcbProducto.Controls.Add(this.txtProdNombre);
-            // lblProdDescripcion
-            this.lblProdDescripcion.AutoSize = true;
-            this.lblProdDescripcion.Location = new System.Drawing.Point(20, 65);
-            this.lblProdDescripcion.Name = "lblProdDescripcion";
-            this.lblProdDescripcion.Text = "Descripción:";
-            // txtProdDescripcion
-            this.txtProdDescripcion.Location = new System.Drawing.Point(170, 62);
-            this.txtProdDescripcion.Name = "txtProdDescripcion";
-            this.txtProdDescripcion.Size = new System.Drawing.Size(260, 23);
-            this.tcbProducto.Controls.Add(this.lblProdDescripcion);
-            this.tcbProducto.Controls.Add(this.txtProdDescripcion);
+            pbxVendedor.BorderStyle = BorderStyle.FixedSingle;
+            pbxVendedor.Image = (Image)resources.GetObject("pbxVendedor.Image");
+            pbxVendedor.Location = new Point(24, 21);
+            pbxVendedor.Name = "pbxVendedor";
+            pbxVendedor.Size = new Size(205, 242);
+            pbxVendedor.SizeMode = PictureBoxSizeMode.Zoom;
+            pbxVendedor.TabIndex = 0;
+            pbxVendedor.TabStop = false;
+            // 
+            // tcbProducto
+            // 
+            tcbProducto.BackColor = Color.WhiteSmoke;
+            tcbProducto.Controls.Add(groupBox2);
+            tcbProducto.Controls.Add(groupBox1);
+            tcbProducto.Controls.Add(pbxFotoproducto);
+            tcbProducto.Font = new Font("Microsoft Sans Serif", 10F);
+            tcbProducto.ImageKey = "Productos";
+            tcbProducto.Location = new Point(4, 42);
+            tcbProducto.Name = "tcbProducto";
+            tcbProducto.Size = new Size(952, 342);
+            tcbProducto.TabIndex = 0;
+            tcbProducto.Text = "Productos";
+            // 
+            // groupBox2
+            // 
+            groupBox2.Controls.Add(lblProdPrecioCosto);
+            groupBox2.Controls.Add(txtProdPrecioCosto);
+            groupBox2.Controls.Add(txtProdMargen);
+            groupBox2.Controls.Add(txtProdIva);
+            groupBox2.Controls.Add(txtProdPrecioBruto);
+            groupBox2.Controls.Add(txtProdPrecioVenta);
+            groupBox2.Controls.Add(lblProdMargen);
+            groupBox2.Controls.Add(lblProdIva);
+            groupBox2.Controls.Add(lblProdPrecioBruto);
+            groupBox2.Controls.Add(lblProdPrecioVenta);
+            groupBox2.ForeColor = Color.MidnightBlue;
+            groupBox2.Location = new Point(354, 36);
+            groupBox2.Name = "groupBox2";
+            groupBox2.Size = new Size(266, 234);
+            groupBox2.TabIndex = 22;
+            groupBox2.TabStop = false;
+            groupBox2.Text = "Precios";
+            // 
             // lblProdPrecioCosto
-            this.lblProdPrecioCosto.AutoSize = true;
-            this.lblProdPrecioCosto.Location = new System.Drawing.Point(20, 105);
-            this.lblProdPrecioCosto.Name = "lblProdPrecioCosto";
-            this.lblProdPrecioCosto.Text = "Precio costo:";
+            // 
+            lblProdPrecioCosto.AutoSize = true;
+            lblProdPrecioCosto.Location = new Point(21, 25);
+            lblProdPrecioCosto.Name = "lblProdPrecioCosto";
+            lblProdPrecioCosto.Size = new Size(90, 17);
+            lblProdPrecioCosto.TabIndex = 15;
+            lblProdPrecioCosto.Text = "Precio costo:";
+            // 
             // txtProdPrecioCosto
-            this.txtProdPrecioCosto.Location = new System.Drawing.Point(170, 102);
-            this.txtProdPrecioCosto.Name = "txtProdPrecioCosto";
-            this.txtProdPrecioCosto.Size = new System.Drawing.Size(260, 23);
-            this.tcbProducto.Controls.Add(this.lblProdPrecioCosto);
-            this.tcbProducto.Controls.Add(this.txtProdPrecioCosto);
-            // lblProdMargen
-            this.lblProdMargen.AutoSize = true;
-            this.lblProdMargen.Location = new System.Drawing.Point(20, 145);
-            this.lblProdMargen.Name = "lblProdMargen";
-            this.lblProdMargen.Text = "Margen:";
+            // 
+            txtProdPrecioCosto.Location = new Point(125, 21);
+            txtProdPrecioCosto.Name = "txtProdPrecioCosto";
+            txtProdPrecioCosto.Size = new Size(115, 23);
+            txtProdPrecioCosto.TabIndex = 16;
+            // 
             // txtProdMargen
-            this.txtProdMargen.Location = new System.Drawing.Point(170, 142);
-            this.txtProdMargen.Name = "txtProdMargen";
-            this.txtProdMargen.Size = new System.Drawing.Size(260, 23);
-            this.tcbProducto.Controls.Add(this.lblProdMargen);
-            this.tcbProducto.Controls.Add(this.txtProdMargen);
-            // lblProdIva
-            this.lblProdIva.AutoSize = true;
-            this.lblProdIva.Location = new System.Drawing.Point(20, 185);
-            this.lblProdIva.Name = "lblProdIva";
-            this.lblProdIva.Text = "IVA:";
+            // 
+            txtProdMargen.Location = new Point(125, 61);
+            txtProdMargen.Name = "txtProdMargen";
+            txtProdMargen.Size = new Size(115, 23);
+            txtProdMargen.TabIndex = 18;
+            // 
             // txtProdIva
-            this.txtProdIva.Location = new System.Drawing.Point(170, 182);
-            this.txtProdIva.Name = "txtProdIva";
-            this.txtProdIva.Size = new System.Drawing.Size(260, 23);
-            this.tcbProducto.Controls.Add(this.lblProdIva);
-            this.tcbProducto.Controls.Add(this.txtProdIva);
-            // lblProdPrecioBruto
-            this.lblProdPrecioBruto.AutoSize = true;
-            this.lblProdPrecioBruto.Location = new System.Drawing.Point(20, 225);
-            this.lblProdPrecioBruto.Name = "lblProdPrecioBruto";
-            this.lblProdPrecioBruto.Text = "Precio bruto:";
+            // 
+            txtProdIva.Location = new Point(125, 101);
+            txtProdIva.Name = "txtProdIva";
+            txtProdIva.Size = new Size(115, 23);
+            txtProdIva.TabIndex = 20;
+            // 
             // txtProdPrecioBruto
-            this.txtProdPrecioBruto.Location = new System.Drawing.Point(170, 222);
-            this.txtProdPrecioBruto.Name = "txtProdPrecioBruto";
-            this.txtProdPrecioBruto.Size = new System.Drawing.Size(260, 23);
-            this.tcbProducto.Controls.Add(this.lblProdPrecioBruto);
-            this.tcbProducto.Controls.Add(this.txtProdPrecioBruto);
-            // lblProdPrecioVenta
-            this.lblProdPrecioVenta.AutoSize = true;
-            this.lblProdPrecioVenta.Location = new System.Drawing.Point(20, 265);
-            this.lblProdPrecioVenta.Name = "lblProdPrecioVenta";
-            this.lblProdPrecioVenta.Text = "Precio venta:";
+            // 
+            txtProdPrecioBruto.BackColor = Color.Gainsboro;
+            txtProdPrecioBruto.Location = new Point(125, 141);
+            txtProdPrecioBruto.Name = "txtProdPrecioBruto";
+            txtProdPrecioBruto.ReadOnly = true;
+            txtProdPrecioBruto.Size = new Size(115, 23);
+            txtProdPrecioBruto.TabIndex = 22;
+            // 
             // txtProdPrecioVenta
-            this.txtProdPrecioVenta.Location = new System.Drawing.Point(170, 262);
-            this.txtProdPrecioVenta.Name = "txtProdPrecioVenta";
-            this.txtProdPrecioVenta.Size = new System.Drawing.Size(260, 23);
-            this.tcbProducto.Controls.Add(this.lblProdPrecioVenta);
-            this.tcbProducto.Controls.Add(this.txtProdPrecioVenta);
+            // 
+            txtProdPrecioVenta.BackColor = Color.Gainsboro;
+            txtProdPrecioVenta.Location = new Point(125, 181);
+            txtProdPrecioVenta.Name = "txtProdPrecioVenta";
+            txtProdPrecioVenta.ReadOnly = true;
+            txtProdPrecioVenta.Size = new Size(115, 23);
+            txtProdPrecioVenta.TabIndex = 24;
+            // 
+            // lblProdMargen
+            // 
+            lblProdMargen.AutoSize = true;
+            lblProdMargen.Location = new Point(21, 65);
+            lblProdMargen.Name = "lblProdMargen";
+            lblProdMargen.Size = new Size(60, 17);
+            lblProdMargen.TabIndex = 17;
+            lblProdMargen.Text = "Margen:";
+            // 
+            // lblProdIva
+            // 
+            lblProdIva.AutoSize = true;
+            lblProdIva.Location = new Point(21, 105);
+            lblProdIva.Name = "lblProdIva";
+            lblProdIva.Size = new Size(33, 17);
+            lblProdIva.TabIndex = 19;
+            lblProdIva.Text = "IVA:";
+            // 
+            // lblProdPrecioBruto
+            // 
+            lblProdPrecioBruto.AutoSize = true;
+            lblProdPrecioBruto.Location = new Point(21, 145);
+            lblProdPrecioBruto.Name = "lblProdPrecioBruto";
+            lblProdPrecioBruto.Size = new Size(89, 17);
+            lblProdPrecioBruto.TabIndex = 21;
+            lblProdPrecioBruto.Text = "Precio bruto:";
+            // 
+            // lblProdPrecioVenta
+            // 
+            lblProdPrecioVenta.AutoSize = true;
+            lblProdPrecioVenta.Location = new Point(21, 185);
+            lblProdPrecioVenta.Name = "lblProdPrecioVenta";
+            lblProdPrecioVenta.Size = new Size(91, 17);
+            lblProdPrecioVenta.TabIndex = 23;
+            lblProdPrecioVenta.Text = "Precio venta:";
+            // 
+            // groupBox1
+            // 
+            groupBox1.Controls.Add(lblProdNombre);
+            groupBox1.Controls.Add(txtProdNombre);
+            groupBox1.Controls.Add(lblProdDescripcion);
+            groupBox1.Controls.Add(txtProdDescripcion);
+            groupBox1.Controls.Add(lblProdProveedor);
+            groupBox1.Controls.Add(txtProdProveedor);
+            groupBox1.Controls.Add(lblProdCategoria);
+            groupBox1.Controls.Add(cmbProdCategoria);
+            groupBox1.Controls.Add(lblProdSubcategoria);
+            groupBox1.Controls.Add(cmbProdSubcategoria);
+            groupBox1.ForeColor = Color.MidnightBlue;
+            groupBox1.Location = new Point(8, 36);
+            groupBox1.Name = "groupBox1";
+            groupBox1.Size = new Size(266, 234);
+            groupBox1.TabIndex = 21;
+            groupBox1.TabStop = false;
+            groupBox1.Text = "Datos del producto";
+            // 
+            // lblProdNombre
+            // 
+            lblProdNombre.AutoSize = true;
+            lblProdNombre.Location = new Point(18, 27);
+            lblProdNombre.Name = "lblProdNombre";
+            lblProdNombre.Size = new Size(62, 17);
+            lblProdNombre.TabIndex = 21;
+            lblProdNombre.Text = "Nombre:";
+            // 
+            // txtProdNombre
+            // 
+            txtProdNombre.Location = new Point(122, 25);
+            txtProdNombre.Name = "txtProdNombre";
+            txtProdNombre.Size = new Size(117, 23);
+            txtProdNombre.TabIndex = 22;
+            // 
+            // lblProdDescripcion
+            // 
+            lblProdDescripcion.AutoSize = true;
+            lblProdDescripcion.Location = new Point(18, 67);
+            lblProdDescripcion.Name = "lblProdDescripcion";
+            lblProdDescripcion.Size = new Size(86, 17);
+            lblProdDescripcion.TabIndex = 23;
+            lblProdDescripcion.Text = "Descripción:";
+            // 
+            // txtProdDescripcion
+            // 
+            txtProdDescripcion.Location = new Point(122, 65);
+            txtProdDescripcion.Name = "txtProdDescripcion";
+            txtProdDescripcion.Size = new Size(117, 23);
+            txtProdDescripcion.TabIndex = 24;
+            // 
             // lblProdProveedor
-            this.lblProdProveedor.AutoSize = true;
-            this.lblProdProveedor.Location = new System.Drawing.Point(20, 305);
-            this.lblProdProveedor.Name = "lblProdProveedor";
-            this.lblProdProveedor.Text = "Proveedor:";
+            // 
+            lblProdProveedor.AutoSize = true;
+            lblProdProveedor.Location = new Point(18, 107);
+            lblProdProveedor.Name = "lblProdProveedor";
+            lblProdProveedor.Size = new Size(78, 17);
+            lblProdProveedor.TabIndex = 25;
+            lblProdProveedor.Text = "Proveedor:";
+            // 
             // txtProdProveedor
-            this.txtProdProveedor.Location = new System.Drawing.Point(170, 302);
-            this.txtProdProveedor.Name = "txtProdProveedor";
-            this.txtProdProveedor.Size = new System.Drawing.Size(260, 23);
-            this.tcbProducto.Controls.Add(this.lblProdProveedor);
-            this.tcbProducto.Controls.Add(this.txtProdProveedor);
+            // 
+            txtProdProveedor.Location = new Point(122, 105);
+            txtProdProveedor.Name = "txtProdProveedor";
+            txtProdProveedor.Size = new Size(117, 23);
+            txtProdProveedor.TabIndex = 26;
+            // 
             // lblProdCategoria
-            this.lblProdCategoria.AutoSize = true;
-            this.lblProdCategoria.Location = new System.Drawing.Point(20, 345);
-            this.lblProdCategoria.Name = "lblProdCategoria";
-            this.lblProdCategoria.Text = "Categoría:";
+            // 
+            lblProdCategoria.AutoSize = true;
+            lblProdCategoria.Location = new Point(18, 148);
+            lblProdCategoria.Name = "lblProdCategoria";
+            lblProdCategoria.Size = new Size(73, 17);
+            lblProdCategoria.TabIndex = 27;
+            lblProdCategoria.Text = "Categoría:";
+            // 
             // cmbProdCategoria
-            this.cmbProdCategoria.Location = new System.Drawing.Point(170, 342);
-            this.cmbProdCategoria.Name = "cmbProdCategoria";
-            this.cmbProdCategoria.Size = new System.Drawing.Size(260, 23);
-            this.cmbProdCategoria.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbProdCategoria.Items.AddRange(new object[] { "CATEGORIA A", "CATEGORIA B", "CATEGORIA C" });
-            this.tcbProducto.Controls.Add(this.lblProdCategoria);
-            this.tcbProducto.Controls.Add(this.cmbProdCategoria);
+            // 
+            cmbProdCategoria.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbProdCategoria.Items.AddRange(new object[] { "CATEGORIA A", "CATEGORIA B", "CATEGORIA C" });
+            cmbProdCategoria.Location = new Point(122, 145);
+            cmbProdCategoria.Name = "cmbProdCategoria";
+            cmbProdCategoria.Size = new Size(117, 24);
+            cmbProdCategoria.TabIndex = 28;
+            // 
             // lblProdSubcategoria
-            this.lblProdSubcategoria.AutoSize = true;
-            this.lblProdSubcategoria.Location = new System.Drawing.Point(20, 385);
-            this.lblProdSubcategoria.Name = "lblProdSubcategoria";
-            this.lblProdSubcategoria.Text = "Subcategoría:";
+            // 
+            lblProdSubcategoria.AutoSize = true;
+            lblProdSubcategoria.Location = new Point(18, 189);
+            lblProdSubcategoria.Name = "lblProdSubcategoria";
+            lblProdSubcategoria.Size = new Size(96, 17);
+            lblProdSubcategoria.TabIndex = 29;
+            lblProdSubcategoria.Text = "Subcategoría:";
+            // 
             // cmbProdSubcategoria
-            this.cmbProdSubcategoria.Location = new System.Drawing.Point(170, 382);
-            this.cmbProdSubcategoria.Name = "cmbProdSubcategoria";
-            this.cmbProdSubcategoria.Size = new System.Drawing.Size(260, 23);
-            this.cmbProdSubcategoria.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbProdSubcategoria.Items.AddRange(new object[] { "SUBCATEGORIA A.A", "SUBCATEGORIA A.B", "SUBCATEGORIA A.C", "SUBCATEGORIA B.B", "SUBCATEGORIA B.C", "SUBCATEGORIA C.C" });
-            this.tcbProducto.Controls.Add(this.lblProdSubcategoria);
-            this.tcbProducto.Controls.Add(this.cmbProdSubcategoria);
-            // lblVenNombre
-            this.lblVenNombre.AutoSize = true;
-            this.lblVenNombre.Location = new System.Drawing.Point(20, 25);
-            this.lblVenNombre.Name = "lblVenNombre";
-            this.lblVenNombre.Text = "Nombre:";
-            // txtVenNombre
-            this.txtVenNombre.Location = new System.Drawing.Point(170, 22);
-            this.txtVenNombre.Name = "txtVenNombre";
-            this.txtVenNombre.Size = new System.Drawing.Size(260, 23);
-            this.tbcVendedor.Controls.Add(this.lblVenNombre);
-            this.tbcVendedor.Controls.Add(this.txtVenNombre);
-            // lblVenApellido
-            this.lblVenApellido.AutoSize = true;
-            this.lblVenApellido.Location = new System.Drawing.Point(20, 65);
-            this.lblVenApellido.Name = "lblVenApellido";
-            this.lblVenApellido.Text = "Apellido:";
-            // txtVenApellido
-            this.txtVenApellido.Location = new System.Drawing.Point(170, 62);
-            this.txtVenApellido.Name = "txtVenApellido";
-            this.txtVenApellido.Size = new System.Drawing.Size(260, 23);
-            this.tbcVendedor.Controls.Add(this.lblVenApellido);
-            this.tbcVendedor.Controls.Add(this.txtVenApellido);
-            // lblVenDni
-            this.lblVenDni.AutoSize = true;
-            this.lblVenDni.Location = new System.Drawing.Point(20, 105);
-            this.lblVenDni.Name = "lblVenDni";
-            this.lblVenDni.Text = "DNI:";
-            // txtVenDni
-            this.txtVenDni.Location = new System.Drawing.Point(170, 102);
-            this.txtVenDni.Name = "txtVenDni";
-            this.txtVenDni.Size = new System.Drawing.Size(260, 23);
-            this.tbcVendedor.Controls.Add(this.lblVenDni);
-            this.tbcVendedor.Controls.Add(this.txtVenDni);
-            // lblVenCuit
-            this.lblVenCuit.AutoSize = true;
-            this.lblVenCuit.Location = new System.Drawing.Point(20, 145);
-            this.lblVenCuit.Name = "lblVenCuit";
-            this.lblVenCuit.Text = "CUIT:";
-            // mtxVenCuit
-            this.mtxVenCuit.Location = new System.Drawing.Point(170, 142);
-            this.mtxVenCuit.Name = "mtxVenCuit";
-            this.mtxVenCuit.Size = new System.Drawing.Size(260, 23);
-            this.mtxVenCuit.Mask = "99-99999999-9";
-            this.tbcVendedor.Controls.Add(this.lblVenCuit);
-            this.tbcVendedor.Controls.Add(this.mtxVenCuit);
+            // 
+            cmbProdSubcategoria.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbProdSubcategoria.Items.AddRange(new object[] { "SUBCATEGORIA A.A", "SUBCATEGORIA A.B", "SUBCATEGORIA A.C", "SUBCATEGORIA B.B", "SUBCATEGORIA B.C", "SUBCATEGORIA C.C" });
+            cmbProdSubcategoria.Location = new Point(122, 186);
+            cmbProdSubcategoria.Name = "cmbProdSubcategoria";
+            cmbProdSubcategoria.Size = new Size(117, 24);
+            cmbProdSubcategoria.TabIndex = 30;
+            // 
+            // pbxFotoproducto
+            // 
+            pbxFotoproducto.BorderStyle = BorderStyle.FixedSingle;
+            pbxFotoproducto.Image = (Image)resources.GetObject("pbxFotoproducto.Image");
+            pbxFotoproducto.Location = new Point(700, 25);
+            pbxFotoproducto.Name = "pbxFotoproducto";
+            pbxFotoproducto.Size = new Size(190, 260);
+            pbxFotoproducto.SizeMode = PictureBoxSizeMode.Zoom;
+            pbxFotoproducto.TabIndex = 0;
+            pbxFotoproducto.TabStop = false;
+            pbxFotoproducto.Click += pbxFotoproducto_Click;
+            // 
+            // tbcPrincipal
+            // 
+            tbcPrincipal.Controls.Add(tcbProducto);
+            tbcPrincipal.Controls.Add(tbcVendedor);
+            tbcPrincipal.Controls.Add(tbcClienteIndividuo);
+            tbcPrincipal.Controls.Add(tbcClienteEmpresa);
+            tbcPrincipal.Dock = DockStyle.Fill;
+            tbcPrincipal.Font = new Font("Microsoft Sans Serif", 10F, FontStyle.Bold);
+            tbcPrincipal.ImageList = imageList1;
+            tbcPrincipal.ItemSize = new Size(140, 38);
+            tbcPrincipal.Location = new Point(0, 24);
+            tbcPrincipal.Name = "tbcPrincipal";
+            tbcPrincipal.SelectedIndex = 0;
+            tbcPrincipal.Size = new Size(960, 388);
+            tbcPrincipal.SizeMode = TabSizeMode.Fixed;
+            tbcPrincipal.TabIndex = 1;
             // 
             // Presentacion
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 520);
-            this.Controls.Add(this.tbcPrincipal);
-            this.Controls.Add(this.menuStrip1);
-            this.MainMenuStrip = this.menuStrip1;
-            this.Name = "frmPrincipal";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "INSUMOS DE COMPUTACIÓN";
-            this.menuStrip1.ResumeLayout(false);
-            this.menuStrip1.PerformLayout();
-            this.tbcPrincipal.ResumeLayout(false);
-            this.tcbProducto.ResumeLayout(false);
-            this.tcbProducto.PerformLayout();
-            this.tbcVendedor.ResumeLayout(false);
-            this.tbcVendedor.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pbxFotoproducto)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pbxVendedor)).EndInit();
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleDimensions = new SizeF(7F, 17F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(960, 412);
+            Controls.Add(tbcPrincipal);
+            Controls.Add(menuStrip1);
+            Font = new Font("Segoe UI", 10F);
+            MainMenuStrip = menuStrip1;
+            Name = "Presentacion";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "INSUMOS DE COMPUTACIÓN";
+            menuStrip1.ResumeLayout(false);
+            menuStrip1.PerformLayout();
+            tbcClienteEmpresa.ResumeLayout(false);
+            tbcClienteEmpresa.PerformLayout();
+            tbcClienteIndividuo.ResumeLayout(false);
+            tbcClienteIndividuo.PerformLayout();
+            tbcVendedor.ResumeLayout(false);
+            groupBox3.ResumeLayout(false);
+            groupBox3.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pbxVendedor).EndInit();
+            tcbProducto.ResumeLayout(false);
+            groupBox2.ResumeLayout(false);
+            groupBox2.PerformLayout();
+            groupBox1.ResumeLayout(false);
+            groupBox1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pbxFotoproducto).EndInit();
+            tbcPrincipal.ResumeLayout(false);
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
@@ -349,40 +553,45 @@
         private System.Windows.Forms.ToolStripMenuItem toolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem toolStripMenuItem2;
         private System.Windows.Forms.ImageList imageList1;
-        private System.Windows.Forms.TabControl tbcPrincipal;
-        private System.Windows.Forms.TabPage tcbProducto;
-        private System.Windows.Forms.TabPage tbcVendedor;
-        private System.Windows.Forms.TabPage tbcClienteIndividuo;
-        private System.Windows.Forms.TabPage tbcClienteEmpresa;
-        private System.Windows.Forms.PictureBox pbxFotoproducto;
-        private System.Windows.Forms.PictureBox pbxVendedor;
-        private System.Windows.Forms.Label lblProdNombre;
-        private System.Windows.Forms.TextBox txtProdNombre;
-        private System.Windows.Forms.Label lblProdDescripcion;
-        private System.Windows.Forms.TextBox txtProdDescripcion;
-        private System.Windows.Forms.Label lblProdPrecioCosto;
-        private System.Windows.Forms.TextBox txtProdPrecioCosto;
-        private System.Windows.Forms.Label lblProdMargen;
-        private System.Windows.Forms.TextBox txtProdMargen;
-        private System.Windows.Forms.Label lblProdIva;
-        private System.Windows.Forms.TextBox txtProdIva;
-        private System.Windows.Forms.Label lblProdPrecioBruto;
-        private System.Windows.Forms.TextBox txtProdPrecioBruto;
-        private System.Windows.Forms.Label lblProdPrecioVenta;
-        private System.Windows.Forms.TextBox txtProdPrecioVenta;
-        private System.Windows.Forms.Label lblProdProveedor;
-        private System.Windows.Forms.TextBox txtProdProveedor;
-        private System.Windows.Forms.Label lblProdCategoria;
-        private System.Windows.Forms.ComboBox cmbProdCategoria;
-        private System.Windows.Forms.Label lblProdSubcategoria;
-        private System.Windows.Forms.ComboBox cmbProdSubcategoria;
-        private System.Windows.Forms.Label lblVenNombre;
-        private System.Windows.Forms.TextBox txtVenNombre;
-        private System.Windows.Forms.Label lblVenApellido;
-        private System.Windows.Forms.TextBox txtVenApellido;
-        private System.Windows.Forms.Label lblVenDni;
-        private System.Windows.Forms.TextBox txtVenDni;
-        private System.Windows.Forms.Label lblVenCuit;
-        private System.Windows.Forms.MaskedTextBox mtxVenCuit;
+        private TabPage tbcClienteEmpresa;
+        private Label lblEmpresasEnDesarrollo;
+        private TabPage tbcClienteIndividuo;
+        private Label lblClientesEnDesarrollo;
+        private TabPage tbcVendedor;
+        private PictureBox pbxVendedor;
+        private TabPage tcbProducto;
+        private GroupBox groupBox2;
+        private Label lblProdPrecioCosto;
+        private TextBox txtProdPrecioCosto;
+        private TextBox txtProdMargen;
+        private TextBox txtProdIva;
+        private TextBox txtProdPrecioBruto;
+        private TextBox txtProdPrecioVenta;
+        private Label lblProdMargen;
+        private Label lblProdIva;
+        private Label lblProdPrecioBruto;
+        private Label lblProdPrecioVenta;
+        private GroupBox groupBox1;
+        private Label lblProdNombre;
+        private TextBox txtProdNombre;
+        private Label lblProdDescripcion;
+        private TextBox txtProdDescripcion;
+        private Label lblProdProveedor;
+        private TextBox txtProdProveedor;
+        private Label lblProdCategoria;
+        private ComboBox cmbProdCategoria;
+        private Label lblProdSubcategoria;
+        private ComboBox cmbProdSubcategoria;
+        private PictureBox pbxFotoproducto;
+        private TabControl tbcPrincipal;
+        private GroupBox groupBox3;
+        private Label lblVenNombre;
+        private TextBox txtVenNombre;
+        private TextBox txtVenApellido;
+        private TextBox txtVenDni;
+        private Label lblVenApellido;
+        private Label lblVenDni;
+        private Label lblVenCuit;
+        private MaskedTextBox mtxVenCuit;
     }
 }

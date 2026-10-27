@@ -1,0 +1,21 @@
+﻿namespace Integrador2026.Entidades
+{
+    public abstract class Cliente
+    {
+        public Cliente(string pNombre, string pCUIT, string pEmail,
+                       string pTelefono, string pDireccion)
+        {
+            this.Nombre = pNombre;
+            this.CUIT = pCUIT;
+            this.Email = pEmail;
+            this.Telefono = pTelefono;
+            this.Direccion = pDireccion;
+        }
+
+        public string Nombre { get; set; }
+        public string CUIT { get; set; }
+        public string Email { get; set; }
+        public string Telefono { get; set; }
+        public string Direccion { get; set; }
+    }
+}
