@@ -251,6 +251,7 @@
             mtxVenCuit.Name = "mtxVenCuit";
             mtxVenCuit.Size = new Size(130, 23);
             mtxVenCuit.TabIndex = 16;
+            mtxVenCuit.Enter += mtxVenCuit_Enter;
             // 
             // pbxVendedor
             // 

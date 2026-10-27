@@ -69,5 +69,10 @@
         {
 
         }
+
+        private void mtxVenCuit_Enter(object sender, EventArgs e)
+        {
+            BeginInvoke(new Action(() => mtxVenCuit.Select(0, 0)));
+        }
     }
 }
