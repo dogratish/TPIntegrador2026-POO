@@ -22,7 +22,7 @@
         public double Margen { get; set; }
         public double IVA { get; set; }
 
-        // Solo lectura: se calculan, no se asignan
+        // se calculan y no se asignan
         public decimal PrecioBruto
         {
             get { return this.PrecioCosto + this.PrecioCosto * Convert.ToDecimal(this.Margen); }
