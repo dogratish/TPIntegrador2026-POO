@@ -38,6 +38,15 @@
             lblVenCuit = new Label();
             mtxVenCuit = new MaskedTextBox();
             pbxVendedor = new PictureBox();
+            lblVenBuscar = new Label();
+            txtVenBuscar = new TextBox();
+            btnVenBuscar = new Button();
+            btnVenVerTodos = new Button();
+            btnVenAgregar = new Button();
+            btnVenModificar = new Button();
+            btnVenEliminar = new Button();
+            btnVenLimpiar = new Button();
+            dgvVendedores = new DataGridView();
             tcbProducto = new TabPage();
             groupBox2 = new GroupBox();
             lblProdPrecioCosto = new Label();
@@ -62,6 +71,15 @@
             lblProdSubcategoria = new Label();
             cmbProdSubcategoria = new ComboBox();
             pbxFotoproducto = new PictureBox();
+            dgvProductos = new DataGridView();
+            lblProdBuscar = new Label();
+            txtProdBuscar = new TextBox();
+            btnProdBuscar = new Button();
+            btnProdVerTodos = new Button();
+            btnProdAgregar = new Button();
+            btnProdModificar = new Button();
+            btnProdEliminar = new Button();
+            btnProdLimpiar = new Button();
             tbcPrincipal = new TabControl();
             menuStrip1.SuspendLayout();
             tbcClienteEmpresa.SuspendLayout();
@@ -69,10 +87,12 @@
             tbcVendedor.SuspendLayout();
             groupBox3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pbxVendedor).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgvVendedores).BeginInit();
             tcbProducto.SuspendLayout();
             groupBox2.SuspendLayout();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pbxFotoproducto).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgvProductos).BeginInit();
             tbcPrincipal.SuspendLayout();
             SuspendLayout();
             // 
@@ -116,7 +136,7 @@
             tbcClienteEmpresa.ImageKey = "Empresas";
             tbcClienteEmpresa.Location = new Point(4, 42);
             tbcClienteEmpresa.Name = "tbcClienteEmpresa";
-            tbcClienteEmpresa.Size = new Size(952, 342);
+            tbcClienteEmpresa.Size = new Size(952, 590);
             tbcClienteEmpresa.TabIndex = 3;
             tbcClienteEmpresa.Text = "Empresas";
             // 
@@ -125,7 +145,7 @@
             lblEmpresasEnDesarrollo.AutoSize = true;
             lblEmpresasEnDesarrollo.Font = new Font("Segoe UI", 20F);
             lblEmpresasEnDesarrollo.ForeColor = Color.Gray;
-            lblEmpresasEnDesarrollo.Location = new Point(309, 153);
+            lblEmpresasEnDesarrollo.Location = new Point(309, 277);
             lblEmpresasEnDesarrollo.Name = "lblEmpresasEnDesarrollo";
             lblEmpresasEnDesarrollo.Size = new Size(334, 37);
             lblEmpresasEnDesarrollo.TabIndex = 1;
@@ -139,7 +159,7 @@
             tbcClienteIndividuo.ImageKey = "Clientes";
             tbcClienteIndividuo.Location = new Point(4, 42);
             tbcClienteIndividuo.Name = "tbcClienteIndividuo";
-            tbcClienteIndividuo.Size = new Size(952, 342);
+            tbcClienteIndividuo.Size = new Size(952, 590);
             tbcClienteIndividuo.TabIndex = 2;
             tbcClienteIndividuo.Text = "Clientes";
             // 
@@ -148,7 +168,7 @@
             lblClientesEnDesarrollo.AutoSize = true;
             lblClientesEnDesarrollo.Font = new Font("Segoe UI", 20F);
             lblClientesEnDesarrollo.ForeColor = Color.Gray;
-            lblClientesEnDesarrollo.Location = new Point(309, 153);
+            lblClientesEnDesarrollo.Location = new Point(309, 277);
             lblClientesEnDesarrollo.Name = "lblClientesEnDesarrollo";
             lblClientesEnDesarrollo.Size = new Size(334, 37);
             lblClientesEnDesarrollo.TabIndex = 0;
@@ -161,11 +181,20 @@
             tbcVendedor.BackColor = Color.WhiteSmoke;
             tbcVendedor.Controls.Add(groupBox3);
             tbcVendedor.Controls.Add(pbxVendedor);
+            tbcVendedor.Controls.Add(lblVenBuscar);
+            tbcVendedor.Controls.Add(txtVenBuscar);
+            tbcVendedor.Controls.Add(btnVenBuscar);
+            tbcVendedor.Controls.Add(btnVenVerTodos);
+            tbcVendedor.Controls.Add(btnVenAgregar);
+            tbcVendedor.Controls.Add(btnVenModificar);
+            tbcVendedor.Controls.Add(btnVenEliminar);
+            tbcVendedor.Controls.Add(btnVenLimpiar);
+            tbcVendedor.Controls.Add(dgvVendedores);
             tbcVendedor.Font = new Font("Microsoft Sans Serif", 10F);
             tbcVendedor.ImageKey = "Vendedores";
             tbcVendedor.Location = new Point(4, 42);
             tbcVendedor.Name = "tbcVendedor";
-            tbcVendedor.Size = new Size(952, 342);
+            tbcVendedor.Size = new Size(952, 590);
             tbcVendedor.TabIndex = 1;
             tbcVendedor.Text = "Vendedores";
             // 
@@ -264,17 +293,137 @@
             pbxVendedor.TabIndex = 0;
             pbxVendedor.TabStop = false;
             // 
+            // lblVenBuscar
+            // 
+            lblVenBuscar.AutoSize = true;
+            lblVenBuscar.ForeColor = Color.MidnightBlue;
+            lblVenBuscar.Location = new Point(12, 298);
+            lblVenBuscar.Name = "lblVenBuscar";
+            lblVenBuscar.Size = new Size(56, 17);
+            lblVenBuscar.TabIndex = 2;
+            lblVenBuscar.Text = "Buscar:";
+            // 
+            // txtVenBuscar
+            // 
+            txtVenBuscar.Location = new Point(72, 295);
+            txtVenBuscar.Name = "txtVenBuscar";
+            txtVenBuscar.Size = new Size(200, 23);
+            txtVenBuscar.TabIndex = 3;
+            // 
+            // btnVenBuscar
+            // 
+            btnVenBuscar.BackColor = Color.DodgerBlue;
+            btnVenBuscar.FlatAppearance.BorderSize = 0;
+            btnVenBuscar.FlatStyle = FlatStyle.Flat;
+            btnVenBuscar.ForeColor = Color.White;
+            btnVenBuscar.Location = new Point(280, 290);
+            btnVenBuscar.Name = "btnVenBuscar";
+            btnVenBuscar.Size = new Size(90, 32);
+            btnVenBuscar.TabIndex = 4;
+            btnVenBuscar.Text = "Buscar";
+            btnVenBuscar.UseVisualStyleBackColor = false;
+            // 
+            // btnVenVerTodos
+            // 
+            btnVenVerTodos.BackColor = Color.Gainsboro;
+            btnVenVerTodos.FlatAppearance.BorderSize = 0;
+            btnVenVerTodos.FlatStyle = FlatStyle.Flat;
+            btnVenVerTodos.ForeColor = Color.MidnightBlue;
+            btnVenVerTodos.Location = new Point(376, 290);
+            btnVenVerTodos.Name = "btnVenVerTodos";
+            btnVenVerTodos.Size = new Size(100, 32);
+            btnVenVerTodos.TabIndex = 5;
+            btnVenVerTodos.Text = "Ver todos";
+            btnVenVerTodos.UseVisualStyleBackColor = false;
+            // 
+            // btnVenAgregar
+            // 
+            btnVenAgregar.BackColor = Color.DodgerBlue;
+            btnVenAgregar.FlatAppearance.BorderSize = 0;
+            btnVenAgregar.FlatStyle = FlatStyle.Flat;
+            btnVenAgregar.ForeColor = Color.White;
+            btnVenAgregar.Location = new Point(520, 290);
+            btnVenAgregar.Name = "btnVenAgregar";
+            btnVenAgregar.Size = new Size(90, 32);
+            btnVenAgregar.TabIndex = 6;
+            btnVenAgregar.Text = "Agregar";
+            btnVenAgregar.UseVisualStyleBackColor = false;
+            // 
+            // btnVenModificar
+            // 
+            btnVenModificar.BackColor = Color.DodgerBlue;
+            btnVenModificar.FlatAppearance.BorderSize = 0;
+            btnVenModificar.FlatStyle = FlatStyle.Flat;
+            btnVenModificar.ForeColor = Color.White;
+            btnVenModificar.Location = new Point(616, 290);
+            btnVenModificar.Name = "btnVenModificar";
+            btnVenModificar.Size = new Size(90, 32);
+            btnVenModificar.TabIndex = 7;
+            btnVenModificar.Text = "Modificar";
+            btnVenModificar.UseVisualStyleBackColor = false;
+            // 
+            // btnVenEliminar
+            // 
+            btnVenEliminar.BackColor = Color.Firebrick;
+            btnVenEliminar.FlatAppearance.BorderSize = 0;
+            btnVenEliminar.FlatStyle = FlatStyle.Flat;
+            btnVenEliminar.ForeColor = Color.White;
+            btnVenEliminar.Location = new Point(712, 290);
+            btnVenEliminar.Name = "btnVenEliminar";
+            btnVenEliminar.Size = new Size(90, 32);
+            btnVenEliminar.TabIndex = 8;
+            btnVenEliminar.Text = "Eliminar";
+            btnVenEliminar.UseVisualStyleBackColor = false;
+            // 
+            // btnVenLimpiar
+            // 
+            btnVenLimpiar.BackColor = Color.Gainsboro;
+            btnVenLimpiar.FlatAppearance.BorderSize = 0;
+            btnVenLimpiar.FlatStyle = FlatStyle.Flat;
+            btnVenLimpiar.ForeColor = Color.MidnightBlue;
+            btnVenLimpiar.Location = new Point(808, 290);
+            btnVenLimpiar.Name = "btnVenLimpiar";
+            btnVenLimpiar.Size = new Size(90, 32);
+            btnVenLimpiar.TabIndex = 9;
+            btnVenLimpiar.Text = "Limpiar";
+            btnVenLimpiar.UseVisualStyleBackColor = false;
+            // 
+            // dgvVendedores
+            // 
+            dgvVendedores.AllowUserToAddRows = false;
+            dgvVendedores.AllowUserToDeleteRows = false;
+            dgvVendedores.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            dgvVendedores.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvVendedores.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvVendedores.Location = new Point(8, 330);
+            dgvVendedores.MultiSelect = false;
+            dgvVendedores.Name = "dgvVendedores";
+            dgvVendedores.ReadOnly = true;
+            dgvVendedores.RowHeadersVisible = false;
+            dgvVendedores.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvVendedores.Size = new Size(934, 252);
+            dgvVendedores.TabIndex = 10;
+            // 
             // tcbProducto
             // 
             tcbProducto.BackColor = Color.WhiteSmoke;
             tcbProducto.Controls.Add(groupBox2);
             tcbProducto.Controls.Add(groupBox1);
             tcbProducto.Controls.Add(pbxFotoproducto);
+            tcbProducto.Controls.Add(dgvProductos);
+            tcbProducto.Controls.Add(lblProdBuscar);
+            tcbProducto.Controls.Add(txtProdBuscar);
+            tcbProducto.Controls.Add(btnProdBuscar);
+            tcbProducto.Controls.Add(btnProdVerTodos);
+            tcbProducto.Controls.Add(btnProdAgregar);
+            tcbProducto.Controls.Add(btnProdModificar);
+            tcbProducto.Controls.Add(btnProdEliminar);
+            tcbProducto.Controls.Add(btnProdLimpiar);
             tcbProducto.Font = new Font("Microsoft Sans Serif", 10F);
             tcbProducto.ImageKey = "Productos";
             tcbProducto.Location = new Point(4, 42);
             tcbProducto.Name = "tcbProducto";
-            tcbProducto.Size = new Size(952, 342);
+            tcbProducto.Size = new Size(952, 590);
             tcbProducto.TabIndex = 0;
             tcbProducto.Text = "Productos";
             // 
@@ -397,7 +546,7 @@
             groupBox1.ForeColor = Color.MidnightBlue;
             groupBox1.Location = new Point(8, 36);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(266, 234);
+            groupBox1.Size = new Size(307, 234);
             groupBox1.TabIndex = 21;
             groupBox1.TabStop = false;
             groupBox1.Text = "Datos del producto";
@@ -415,7 +564,7 @@
             // 
             txtProdNombre.Location = new Point(122, 25);
             txtProdNombre.Name = "txtProdNombre";
-            txtProdNombre.Size = new Size(117, 23);
+            txtProdNombre.Size = new Size(156, 23);
             txtProdNombre.TabIndex = 22;
             // 
             // lblProdDescripcion
@@ -431,7 +580,7 @@
             // 
             txtProdDescripcion.Location = new Point(122, 65);
             txtProdDescripcion.Name = "txtProdDescripcion";
-            txtProdDescripcion.Size = new Size(117, 23);
+            txtProdDescripcion.Size = new Size(156, 23);
             txtProdDescripcion.TabIndex = 24;
             // 
             // lblProdProveedor
@@ -447,7 +596,7 @@
             // 
             txtProdProveedor.Location = new Point(122, 105);
             txtProdProveedor.Name = "txtProdProveedor";
-            txtProdProveedor.Size = new Size(117, 23);
+            txtProdProveedor.Size = new Size(156, 23);
             txtProdProveedor.TabIndex = 26;
             // 
             // lblProdCategoria
@@ -465,7 +614,7 @@
             cmbProdCategoria.Items.AddRange(new object[] { "CATEGORIA A", "CATEGORIA B", "CATEGORIA C" });
             cmbProdCategoria.Location = new Point(122, 145);
             cmbProdCategoria.Name = "cmbProdCategoria";
-            cmbProdCategoria.Size = new Size(117, 24);
+            cmbProdCategoria.Size = new Size(156, 24);
             cmbProdCategoria.TabIndex = 28;
             // 
             // lblProdSubcategoria
@@ -480,10 +629,10 @@
             // cmbProdSubcategoria
             // 
             cmbProdSubcategoria.DropDownStyle = ComboBoxStyle.DropDownList;
-            cmbProdSubcategoria.Items.AddRange(new object[] { "SUBCATEGORIA A.A", "SUBCATEGORIA A.B", "SUBCATEGORIA A.C", "SUBCATEGORIA B.B", "SUBCATEGORIA B.C", "SUBCATEGORIA C.C" });
+            cmbProdSubcategoria.Items.AddRange(new object[] { "SUBCATEGORIA A.A", "SUBCATEGORIA A.B", "SUBCATEGORIA A.C", "SUBCATEGORIA B.A", "SUBCATEGORIA B.B", "SUBCATEGORIA B.C", "SUBCATEGORIA C.A", "SUBCATEGORIA C.B", "SUBCATEGORIA C.C" });
             cmbProdSubcategoria.Location = new Point(122, 186);
             cmbProdSubcategoria.Name = "cmbProdSubcategoria";
-            cmbProdSubcategoria.Size = new Size(117, 24);
+            cmbProdSubcategoria.Size = new Size(156, 24);
             cmbProdSubcategoria.TabIndex = 30;
             // 
             // pbxFotoproducto
@@ -498,6 +647,120 @@
             pbxFotoproducto.TabStop = false;
             pbxFotoproducto.Click += pbxFotoproducto_Click;
             // 
+            // dgvProductos
+            // 
+            dgvProductos.AllowUserToAddRows = false;
+            dgvProductos.AllowUserToDeleteRows = false;
+            dgvProductos.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            dgvProductos.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvProductos.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvProductos.Location = new Point(8, 330);
+            dgvProductos.MultiSelect = false;
+            dgvProductos.Name = "dgvProductos";
+            dgvProductos.ReadOnly = true;
+            dgvProductos.RowHeadersVisible = false;
+            dgvProductos.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvProductos.Size = new Size(934, 252);
+            dgvProductos.TabIndex = 3;
+            // 
+            // lblProdBuscar
+            // 
+            lblProdBuscar.AutoSize = true;
+            lblProdBuscar.ForeColor = Color.MidnightBlue;
+            lblProdBuscar.Location = new Point(12, 298);
+            lblProdBuscar.Name = "lblProdBuscar";
+            lblProdBuscar.Size = new Size(56, 17);
+            lblProdBuscar.TabIndex = 4;
+            lblProdBuscar.Text = "Buscar:";
+            // 
+            // txtProdBuscar
+            // 
+            txtProdBuscar.Location = new Point(72, 295);
+            txtProdBuscar.Name = "txtProdBuscar";
+            txtProdBuscar.Size = new Size(200, 23);
+            txtProdBuscar.TabIndex = 5;
+            // 
+            // btnProdBuscar
+            // 
+            btnProdBuscar.BackColor = Color.DodgerBlue;
+            btnProdBuscar.FlatAppearance.BorderSize = 0;
+            btnProdBuscar.FlatStyle = FlatStyle.Flat;
+            btnProdBuscar.ForeColor = Color.White;
+            btnProdBuscar.Location = new Point(280, 290);
+            btnProdBuscar.Name = "btnProdBuscar";
+            btnProdBuscar.Size = new Size(90, 32);
+            btnProdBuscar.TabIndex = 6;
+            btnProdBuscar.Text = "Buscar";
+            btnProdBuscar.UseVisualStyleBackColor = false;
+            btnProdBuscar.Click += btnProdBuscar_Click;
+            // 
+            // btnProdVerTodos
+            // 
+            btnProdVerTodos.BackColor = Color.Gainsboro;
+            btnProdVerTodos.FlatAppearance.BorderSize = 0;
+            btnProdVerTodos.FlatStyle = FlatStyle.Flat;
+            btnProdVerTodos.ForeColor = Color.MidnightBlue;
+            btnProdVerTodos.Location = new Point(376, 290);
+            btnProdVerTodos.Name = "btnProdVerTodos";
+            btnProdVerTodos.Size = new Size(100, 32);
+            btnProdVerTodos.TabIndex = 7;
+            btnProdVerTodos.Text = "Ver todos";
+            btnProdVerTodos.UseVisualStyleBackColor = false;
+            btnProdVerTodos.Click += btnProdVerTodos_Click;
+            // 
+            // btnProdAgregar
+            // 
+            btnProdAgregar.BackColor = Color.DodgerBlue;
+            btnProdAgregar.FlatAppearance.BorderSize = 0;
+            btnProdAgregar.FlatStyle = FlatStyle.Flat;
+            btnProdAgregar.ForeColor = Color.White;
+            btnProdAgregar.Location = new Point(520, 290);
+            btnProdAgregar.Name = "btnProdAgregar";
+            btnProdAgregar.Size = new Size(90, 32);
+            btnProdAgregar.TabIndex = 8;
+            btnProdAgregar.Text = "Agregar";
+            btnProdAgregar.UseVisualStyleBackColor = false;
+            // 
+            // btnProdModificar
+            // 
+            btnProdModificar.BackColor = Color.DodgerBlue;
+            btnProdModificar.FlatAppearance.BorderSize = 0;
+            btnProdModificar.FlatStyle = FlatStyle.Flat;
+            btnProdModificar.ForeColor = Color.White;
+            btnProdModificar.Location = new Point(616, 290);
+            btnProdModificar.Name = "btnProdModificar";
+            btnProdModificar.Size = new Size(90, 32);
+            btnProdModificar.TabIndex = 9;
+            btnProdModificar.Text = "Modificar";
+            btnProdModificar.UseVisualStyleBackColor = false;
+            // 
+            // btnProdEliminar
+            // 
+            btnProdEliminar.BackColor = Color.Firebrick;
+            btnProdEliminar.FlatAppearance.BorderSize = 0;
+            btnProdEliminar.FlatStyle = FlatStyle.Flat;
+            btnProdEliminar.ForeColor = Color.White;
+            btnProdEliminar.Location = new Point(712, 290);
+            btnProdEliminar.Name = "btnProdEliminar";
+            btnProdEliminar.Size = new Size(90, 32);
+            btnProdEliminar.TabIndex = 10;
+            btnProdEliminar.Text = "Eliminar";
+            btnProdEliminar.UseVisualStyleBackColor = false;
+            // 
+            // btnProdLimpiar
+            // 
+            btnProdLimpiar.BackColor = Color.Gainsboro;
+            btnProdLimpiar.FlatAppearance.BorderSize = 0;
+            btnProdLimpiar.FlatStyle = FlatStyle.Flat;
+            btnProdLimpiar.ForeColor = Color.MidnightBlue;
+            btnProdLimpiar.Location = new Point(808, 290);
+            btnProdLimpiar.Name = "btnProdLimpiar";
+            btnProdLimpiar.Size = new Size(90, 32);
+            btnProdLimpiar.TabIndex = 11;
+            btnProdLimpiar.Text = "Limpiar";
+            btnProdLimpiar.UseVisualStyleBackColor = false;
+            btnProdLimpiar.Click += btnProdLimpiar_Click;
+            // 
             // tbcPrincipal
             // 
             tbcPrincipal.Controls.Add(tcbProducto);
@@ -511,7 +774,7 @@
             tbcPrincipal.Location = new Point(0, 24);
             tbcPrincipal.Name = "tbcPrincipal";
             tbcPrincipal.SelectedIndex = 0;
-            tbcPrincipal.Size = new Size(960, 388);
+            tbcPrincipal.Size = new Size(960, 636);
             tbcPrincipal.SizeMode = TabSizeMode.Fixed;
             tbcPrincipal.TabIndex = 1;
             // 
@@ -519,7 +782,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 17F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(960, 412);
+            ClientSize = new Size(960, 660);
             Controls.Add(tbcPrincipal);
             Controls.Add(menuStrip1);
             Font = new Font("Segoe UI", 10F);
@@ -537,12 +800,15 @@
             groupBox3.ResumeLayout(false);
             groupBox3.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pbxVendedor).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvVendedores).EndInit();
             tcbProducto.ResumeLayout(false);
+            tcbProducto.PerformLayout();
             groupBox2.ResumeLayout(false);
             groupBox2.PerformLayout();
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pbxFotoproducto).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvProductos).EndInit();
             tbcPrincipal.ResumeLayout(false);
             ResumeLayout(false);
             PerformLayout();
@@ -560,6 +826,15 @@
         private Label lblClientesEnDesarrollo;
         private TabPage tbcVendedor;
         private PictureBox pbxVendedor;
+        private Label lblVenBuscar;
+        private TextBox txtVenBuscar;
+        private Button btnVenBuscar;
+        private Button btnVenVerTodos;
+        private Button btnVenAgregar;
+        private Button btnVenModificar;
+        private Button btnVenEliminar;
+        private Button btnVenLimpiar;
+        private DataGridView dgvVendedores;
         private TabPage tcbProducto;
         private GroupBox groupBox2;
         private Label lblProdPrecioCosto;
@@ -584,6 +859,15 @@
         private Label lblProdSubcategoria;
         private ComboBox cmbProdSubcategoria;
         private PictureBox pbxFotoproducto;
+        private DataGridView dgvProductos;
+        private Label lblProdBuscar;
+        private TextBox txtProdBuscar;
+        private Button btnProdBuscar;
+        private Button btnProdVerTodos;
+        private Button btnProdAgregar;
+        private Button btnProdModificar;
+        private Button btnProdEliminar;
+        private Button btnProdLimpiar;
         private TabControl tbcPrincipal;
         private GroupBox groupBox3;
         private Label lblVenNombre;

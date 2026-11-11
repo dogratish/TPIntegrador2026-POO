@@ -25,12 +25,12 @@
         // se calculan y no se asignan
         public decimal PrecioBruto
         {
-            get { return this.PrecioCosto + this.PrecioCosto * Convert.ToDecimal(this.Margen); }
+            get { return this.PrecioCosto + Convert.ToDecimal(this.Margen); }
         }
 
         public decimal PrecioVenta
         {
-            get { return this.PrecioBruto + this.PrecioBruto * Convert.ToDecimal(this.IVA); }
+            get { return this.PrecioBruto + Convert.ToDecimal(this.IVA); }
         }
 
         public string Proveedor { get; set; }
